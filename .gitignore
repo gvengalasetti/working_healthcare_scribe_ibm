@@ -29,3 +29,6 @@ build/
 .idea/
 .vscode/
 
+# Local environments
+Medscribe/ibmai/
+
